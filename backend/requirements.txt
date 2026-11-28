@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+httpx
+pymupdf
+beautifulsoup4
+lxml
+pydantic
+python-dotenv
+google-genai

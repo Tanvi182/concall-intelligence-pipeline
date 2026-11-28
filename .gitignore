@@ -1,0 +1,31 @@
+.env
+backend/.venv/
+backend/__pycache__/
+backend/*/__pycache__/
+backend/*.db
+backend/downloads/
+# frontend/node_modules/
+# frontend/dist/
+
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Secrets
+.env
+.env.*
+
+# React
+node_modules/
+dist/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

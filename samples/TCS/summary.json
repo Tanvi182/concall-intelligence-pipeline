@@ -1,0 +1,119 @@
+{
+  "company": "Tata Consultancy Services Ltd",
+  "scrip_code": "532540",
+  "nse_symbol": "TCS",
+  "quarter": "Q2 FY27",
+  "call_date": "2026-10-14",
+  "source": "NSE",
+  "source_url": "https://nsearchives.nseindia.in/corporate/TCS_CORPCS_14102026155941_SEInt14102026_signed.pdf",
+  "tldr": [
+    "TCS sustained its growth momentum in Q2 FY27 with revenue reaching ₹73,188 crore, up 1.3% sequentially in INR terms.",
+    "Order book remained healthy with a TCV of US$9.6 billion, while annualized AI revenue crossed $3.1 billion, accounting for over 10% of overall revenue.",
+    "Operating margin remained stable sequentially at 24%, with net margin at 19%.",
+    "Second-half margin headwinds include MHP acquisition-related dilution, normal furlough seasonality, and continued ecosystem investments."
+  ],
+  "management_commentary": [
+    "TCS sustained its growth momentum in Q2 FY27 despite an environment that remains selective and uneven.",
+    "Discretionary programs without near-term value remain under scrutiny, while AI continues to scale as a structural growth opportunity.",
+    "Portfolio-level pricing is broadly stable, with better pricing on AI revenues and a slight reduction in revenue per employee.",
+    "Management is prioritizing investments for growth and disciplined execution while working towards inching margins higher from current levels."
+  ],
+  "guidance": [
+    "The company does not provide specific revenue or earnings guidance.",
+    "On a medium-term basis, looking at TCV, the pipeline, and client conversations, management is confident that growth momentum will continue.",
+    "For Q3, furlough is expected to be very similar to previous years.",
+    "Long-term margin aspiration remains 26% to 28%."
+  ],
+  "segment_performance": [
+    {
+      "segment": "BFSI",
+      "notes": "Grew 2.5% sequentially and 3.9% year-on-year in constant currency; largest contributor to growth."
+    },
+    {
+      "segment": "Manufacturing",
+      "notes": "Grew 3.1% sequentially and 4.2% year-on-year in constant currency."
+    },
+    {
+      "segment": "Technology and Services",
+      "notes": "Grew 3.1% sequentially and 4.8% year-on-year in constant currency."
+    },
+    {
+      "segment": "Consumer Business",
+      "notes": "Declined 0.7% sequentially and 1% year-on-year; softened in the quarter."
+    },
+    {
+      "segment": "Life Sciences and Healthcare",
+      "notes": "Grew 0.3% sequentially."
+    },
+    {
+      "segment": "Communications and Media",
+      "notes": "Broadly flat."
+    },
+    {
+      "segment": "Energy, Resources and Utilities",
+      "notes": "Declined 0.5% sequentially and softened in the quarter, with structural recovery expected."
+    },
+    {
+      "segment": "India / Regional Markets",
+      "notes": "India revenue grew 6% year-on-year but was down sequentially due to project deferrals."
+    }
+  ],
+  "key_metrics": [
+    {
+      "metric": "Revenue for the quarter",
+      "value": "₹73,188 crore",
+      "context": "Up 1.3% sequentially and 11.2% year-on-year in INR terms; up 0.5% sequentially and 2.8% year-on-year in constant currency."
+    },
+    {
+      "metric": "Operating margins",
+      "value": "24%",
+      "context": "Stable sequentially at the current point in time."
+    },
+    {
+      "metric": "Net margins",
+      "value": "19%",
+      "context": "Reported for the quarter."
+    },
+    {
+      "metric": "TCV (Order book)",
+      "value": "US$9.6 billion",
+      "context": "Excludes Porsche and Best Buy deals."
+    },
+    {
+      "metric": "Annualized AI revenue",
+      "value": "$3.1 billion",
+      "context": "Crossed 10% of overall revenue."
+    },
+    {
+      "metric": "LTM attrition in IT services",
+      "value": "13.3%",
+      "context": "Reduced by 30 basis points sequentially."
+    }
+  ],
+  "notable_qa": [
+    {
+      "question": "Will the momentum in international core markets continue in coming quarters?",
+      "answer": "Confident that growth momentum will continue on a medium-term basis based on TCV, pipeline, and client conversations.",
+      "asked_by": "Sudheer Guntupalli"
+    },
+    {
+      "question": "Are the decline in India revenue and the drop in $100M+ clients correlated, and what caused the India revenue decline?",
+      "answer": "India decrease was due to project deferrals (no structural issue; expected to be delivered later). Client metric drop was due to one specific drop and currency movement pushing an account below the $100M band.",
+      "asked_by": "Ravi Menon"
+    },
+    {
+      "question": "Should AI revenue growth alongside declining traditional non-AI revenue be interpreted as AI substituting traditional services or incremental spending?",
+      "answer": "AI is a net new driver of opportunities and is becoming pervasive across enterprise transformations and operations.",
+      "asked_by": "Ruchi Mukhija"
+    }
+  ],
+  "risks": [
+    "Environment remains selective and uneven.",
+    "Discretionary programs without near-term value remain under scrutiny.",
+    "Retail and consumer products remain sensitive to inflation, energy costs, and selective spending.",
+    "Telecom vertical continues to face pressure.",
+    "Second-half margin headwinds include MHP acquisition-related dilution (~50 bps), normal furlough seasonality, and continued ecosystem investments.",
+    "Regional market (India) headwinds causing deferrals and North America growth lagging the company average."
+  ],
+  "markdown_summary": "# Tata Consultancy Services Ltd (TCS) — Q2 FY27\n**Call Date:** 2026-10-14 | **Source:** NSE | [Original Filing](https://nsearchives.nseindia.in/corporate/TCS_CORPCS_14102026155941_SEInt14102026_signed.pdf)\n\n## TL;DR\n- TCS sustained its growth momentum in Q2 FY27 with revenue reaching ₹73,188 crore, up 1.3% sequentially in INR terms.\n- Order book remained healthy with a TCV of US$9.6 billion, while annualized AI revenue crossed $3.1 billion, accounting for over 10% of overall revenue.\n- Operating margin remained stable sequentially at 24%, with net margin at 19%.\n- Second-half margin headwinds include MHP acquisition-related dilution, normal furlough seasonality, and continued ecosystem investments.\n\n## Management Commentary\n- TCS sustained its growth momentum in Q2 FY27 despite an environment that remains selective and uneven.\n- Discretionary programs without near-term value remain under scrutiny, while AI continues to scale as a structural growth opportunity.\n- Portfolio-level pricing is broadly stable, with better pricing on AI revenues and a slight reduction in revenue per employee.\n- Management is prioritizing investments for growth and disciplined execution while working towards inching margins higher from current levels.\n\n## Guidance & Outlook\n- The company does not provide specific revenue or earnings guidance.\n- On a medium-term basis, looking at TCV, the pipeline, and client conversations, management is confident that growth momentum will continue.\n- For Q3, furlough is expected to be very similar to previous years.\n- Long-term margin aspiration remains 26% to 28%.\n\n## Segment Performance\n- **BFSI:** Grew 2.5% sequentially and 3.9% year-on-year in constant currency; largest contributor to growth.\n- **Manufacturing:** Grew 3.1% sequentially and 4.2% year-on-year in constant currency.\n- **Technology and Services:** Grew 3.1% sequentially and 4.8% year-on-year in constant currency.\n- **Consumer Business:** Declined 0.7% sequentially and 1% year-on-year; softened in the quarter.\n- **Life Sciences and Healthcare:** Grew 0.3% sequentially.\n- **Communications and Media:** Broadly flat.\n- **Energy, Resources and Utilities:** Declined 0.5% sequentially and softened in the quarter, with structural recovery expected.\n- **India / Regional Markets:** India revenue grew 6% year-on-year but was down sequentially due to project deferrals.\n\n## Key Metrics\n- **Revenue for the quarter:** ₹73,188 crore (Up 1.3% sequentially and 11.2% year-on-year in INR terms; up 0.5% sequentially and 2.8% year-on-year in constant currency.)\n- **Operating margins:** 24% (Stable sequentially at the current point in time.)\n- **Net margins:** 19% (Reported for the quarter.)\n- **TCV (Order book):** US$9.6 billion (Excludes Porsche and Best Buy deals.)\n- **Annualized AI revenue:** $3.1 billion (Crossed 10% of overall revenue.)\n- **LTM attrition in IT services:** 13.3% (Reduced by 30 basis points sequentially.)\n\n## Notable Analyst Q&A\n- **Sudheer Guntupalli:** Will the momentum in international core markets continue in coming quarters?\n  - **Management:** Confident that growth momentum will continue on a medium-term basis based on TCV, pipeline, and client conversations.\n- **Ravi Menon:** Are the decline in India revenue and the drop in $100M+ clients correlated, and what caused the India revenue decline?\n  - **Management:** India decrease was due to project deferrals (no structural issue; expected to be delivered later). Client metric drop was due to one specific drop and currency movement pushing an account below the $100M band.\n- **Ruchi Mukhija:** Should AI revenue growth alongside declining traditional non-AI revenue be interpreted as AI substituting traditional services or incremental spending?\n  - **Management:** AI is a net new driver of opportunities and is becoming pervasive across enterprise transformations and operations.\n\n## Risks & Concerns\n- Environment remains selective and uneven.\n- Discretionary programs without near-term value remain under scrutiny.\n- Retail and consumer products remain sensitive to inflation, energy costs, and selective spending.\n- Telecom vertical continues to face pressure.\n- Second-half margin headwinds include MHP acquisition-related dilution (~50 bps), normal furlough seasonality, and continued ecosystem investments.\n- Regional market (India) headwinds causing deferrals and North America growth lagging the company average."
+}

@@ -1,0 +1,99 @@
+{
+  "company": "Sun Pharmaceutical Industries Ltd",
+  "scrip_code": "524715",
+  "nse_symbol": "SUNPHARMA",
+  "quarter": "Q2 FY27",
+  "call_date": "2026-11-04",
+  "source": "NSE",
+  "source_url": "https://nsearchives.nseindia.in/corporate/SUNPHARMA456_04112026191520_IntimationSE20261104EarningsCallTranscriptQ2FY27_Signed.pdf",
+  "tldr": [
+    "Consolidated sales for Q2 FY27 grew 11.8% year-on-year to INR1,61,000 million, with an EBITDA of INR47,439 million and a margin of 29.3%.",
+    "India formulations delivered 17.3% growth to INR55,523 million, maintaining the #1 market position with an 8.6% share.",
+    "US business sales declined 8.2% to USD455 million due to lenalidomide erosion, though up 6.5% quarter-over-quarter.",
+    "Sun Pharma reaffirmed its FY27 top-line guidance of high single-digit growth and expects R&D spend to reach 6% to 7% for the full year."
+  ],
+  "management_commentary": [
+    "Consolidated sales for Q2 FY27 reached INR1,61,000 million representing an 11.8% growth vs. Q2 FY26, supported by an 80.8% gross margin driven by product mix and favorable currency tailwinds.",
+    "Reported net profit after tax for Q2 FY27 was INR19,885 million, and adjusted net profit was INR31,620 million with EPS at INR8.3 per share.",
+    "Global Innovative Medicines grew 6.9% to USD356 million driven by Ilumya, Cequa, and Odomzo, despite a noted slowdown in the US Ilumya business where corrective interventions are in place.",
+    "Management noted that R&D spend tracking lower than intended in Q2 due to clinical trial subject recruitment timing will catch up in H2 to hit full-year guidance of 6% to 7%."
+  ],
+  "guidance": [
+    "Organon acquisition remains on track to close by early 2027 or Q4 of FY27.",
+    "Sun Pharma maintains its original FY27 top-line guidance of high single-digit growth.",
+    "Full-year R&D spend guidance is projected at 6% to 7% of sales, with a significant ramp-up expected in H2."
+  ],
+  "segment_performance": [
+    {
+      "segment": "Global Innovative Medicines",
+      "notes": "Sales reached USD356 million, up 6.9%, accounting for 21.1% of Sun sales, driven by Ilumya, Cequa, and Odomzo."
+    },
+    {
+      "segment": "India Formulations",
+      "notes": "Sales were INR55,523 million, up 17.3%, representing 34.5% of consolidated sales. Ranked #1 with 8.6% market share and 6.7% volume growth with 15 new products launched."
+    },
+    {
+      "segment": "US Business",
+      "notes": "Reported sales of USD455 million, declining 8.2% year-on-year due to lenalidomide erosion, though up 6.5% quarter-over-quarter with 5 generic products launched."
+    },
+    {
+      "segment": "Emerging Markets",
+      "notes": "Formulation revenue reached USD350 million, up 7.6% (7.4% in constant currency), contributing 20.7% of total consolidated revenue."
+    },
+    {
+      "segment": "Rest of the World",
+      "notes": "Formulation revenue came in at USD241 million, making up 14.3% of consolidated revenue."
+    }
+  ],
+  "key_metrics": [
+    {
+      "metric": "Q2 FY27 Sales",
+      "value": "INR1,61,000 million",
+      "context": "11.8% growth vs. Q2 FY26"
+    },
+    {
+      "metric": "Q2 FY27 Gross Margin",
+      "value": "80.8%",
+      "context": "Driven by better product mix and favorable currency tailwinds"
+    },
+    {
+      "metric": "Q2 FY27 EBITDA",
+      "value": "INR47,439 million",
+      "context": "4.8% increase over Q2 FY26 with a 29.3% margin"
+    },
+    {
+      "metric": "Q2 FY27 Net Cash",
+      "value": "USD3.3 billion",
+      "context": "At the consolidated level"
+    },
+    {
+      "metric": "H1 FY27 Sales",
+      "value": "INR3,12,836 million",
+      "context": "11% growth over H1 FY26"
+    }
+  ],
+  "notable_qa": [
+    {
+      "question": "What is driving the slowdown in growth for Ilumya in the US, what actions were taken, and what is the recovery timeline?",
+      "answer": "Identified key things leading to the slowdown; interventions are already in place which, alongside the psoriatic arthritis launch, will return Ilumya to typical growth patterns over the next few quarters.",
+      "asked_by": "Dr. Kunal Dhamesha"
+    },
+    {
+      "question": "Is the sales force/access personnel investment for psoriatic arthritis already in Q2, and are there one-off launch expenses?",
+      "answer": "Built into existing sales force model; expenses are within the overall budget and not extra.",
+      "asked_by": "Dr. Kunal Dhamesha"
+    },
+    {
+      "question": "When to expect meaningful contributions from Leqselvi and Unloxcyt? Is psoriatic arthritis contribution expected to be faster?",
+      "answer": "Confident in both launches; Unloxcyt boosted by NCCN guidelines update (Category 2A preferred) and durable long-term data showing efficacy and tolerability.",
+      "asked_by": "Neha Manpuria"
+    }
+  ],
+  "risks": [
+    "Slowdown in Ilumya sales growth in the US market.",
+    "Voluntary recall of 11 ophthalmology products from the Assam plant and temporary cessation of manufacturing activities.",
+    "Clinical trial subject recruitment timing impacting R&D spend cadence.",
+    "Country-to-country price agreement reviews and pricing/reimbursement dossier queries in Europe delaying commercial launches by 6 to 12 months."
+  ],
+  "markdown_summary": "# Sun Pharmaceutical Industries Ltd (SUNPHARMA) — Q2 FY27\n**Call Date:** 2026-11-04 | **Source:** NSE | [Original Filing](https://nsearchives.nseindia.in/corporate/SUNPHARMA456_04112026191520_IntimationSE20261104EarningsCallTranscriptQ2FY27_Signed.pdf)\n\n## TL;DR\n- Consolidated sales for Q2 FY27 grew 11.8% year-on-year to INR1,61,000 million, with an EBITDA of INR47,439 million and a margin of 29.3%.\n- India formulations delivered 17.3% growth to INR55,523 million, maintaining the #1 market position with an 8.6% share.\n- US business sales declined 8.2% to USD455 million due to lenalidomide erosion, though up 6.5% quarter-over-quarter.\n- Sun Pharma reaffirmed its FY27 top-line guidance of high single-digit growth and expects R&D spend to reach 6% to 7% for the full year.\n\n## Management Commentary\n- Consolidated sales for Q2 FY27 reached INR1,61,000 million representing an 11.8% growth vs. Q2 FY26, supported by an 80.8% gross margin driven by product mix and favorable currency tailwinds.\n- Reported net profit after tax for Q2 FY27 was INR19,885 million, and adjusted net profit was INR31,620 million with EPS at INR8.3 per share.\n- Global Innovative Medicines grew 6.9% to USD356 million driven by Ilumya, Cequa, and Odomzo, despite a noted slowdown in the US Ilumya business where corrective interventions are in place.\n- Management noted that R&D spend tracking lower than intended in Q2 due to clinical trial subject recruitment timing will catch up in H2 to hit full-year guidance of 6% to 7%.\n\n## Guidance & Outlook\n- Organon acquisition remains on track to close by early 2027 or Q4 of FY27.\n- Sun Pharma maintains its original FY27 top-line guidance of high single-digit growth.\n- Full-year R&D spend guidance is projected at 6% to 7% of sales, with a significant ramp-up expected in H2.\n\n## Segment Performance\n- **Global Innovative Medicines:** Sales reached USD356 million, up 6.9%, accounting for 21.1% of Sun sales, driven by Ilumya, Cequa, and Odomzo.\n- **India Formulations:** Sales were INR55,523 million, up 17.3%, representing 34.5% of consolidated sales. Ranked #1 with 8.6% market share and 6.7% volume growth with 15 new products launched.\n- **US Business:** Reported sales of USD455 million, declining 8.2% year-on-year due to lenalidomide erosion, though up 6.5% quarter-over-quarter with 5 generic products launched.\n- **Emerging Markets:** Formulation revenue reached USD350 million, up 7.6% (7.4% in constant currency), contributing 20.7% of total consolidated revenue.\n- **Rest of the World:** Formulation revenue came in at USD241 million, making up 14.3% of consolidated revenue.\n\n## Key Metrics\n- **Q2 FY27 Sales:** INR1,61,000 million (11.8% growth vs. Q2 FY26)\n- **Q2 FY27 Gross Margin:** 80.8% (Driven by better product mix and favorable currency tailwinds)\n- **Q2 FY27 EBITDA:** INR47,439 million (4.8% increase over Q2 FY26 with a 29.3% margin)\n- **Q2 FY27 Net Cash:** USD3.3 billion (At the consolidated level)\n- **H1 FY27 Sales:** INR3,12,836 million (11% growth over H1 FY26)\n\n## Notable Analyst Q&A\n- **Dr. Kunal Dhamesha:** What is driving the slowdown in growth for Ilumya in the US, what actions were taken, and what is the recovery timeline?\n  - **Management:** Identified key things leading to the slowdown; interventions are already in place which, alongside the psoriatic arthritis launch, will return Ilumya to typical growth patterns over the next few quarters.\n- **Dr. Kunal Dhamesha:** Is the sales force/access personnel investment for psoriatic arthritis already in Q2, and are there one-off launch expenses?\n  - **Management:** Built into existing sales force model; expenses are within the overall budget and not extra.\n- **Neha Manpuria:** When to expect meaningful contributions from Leqselvi and Unloxcyt? Is psoriatic arthritis contribution expected to be faster?\n  - **Management:** Confident in both launches; Unloxcyt boosted by NCCN guidelines update (Category 2A preferred) and durable long-term data showing efficacy and tolerability.\n\n## Risks & Concerns\n- Slowdown in Ilumya sales growth in the US market.\n- Voluntary recall of 11 ophthalmology products from the Assam plant and temporary cessation of manufacturing activities.\n- Clinical trial subject recruitment timing impacting R&D spend cadence.\n- Country-to-country price agreement reviews and pricing/reimbursement dossier queries in Europe delaying commercial launches by 6 to 12 months."
+}
