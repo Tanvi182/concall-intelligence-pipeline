@@ -1,4 +1,4 @@
-# Concall Intelligence Pipeline
+**# Concall Intelligence Pipeline
 
 <p align="center">
   <b>Automated Transcript Processing & AI-Powered Financial Insights</b>
@@ -527,3 +527,4 @@ The modular structure provides a foundation for evolving the pipeline into a mor
 ---
 
 **Built as a learning and development project exploring financial document processing, AI-powered summarization, Python backend development and React-based visualization.**
+**
